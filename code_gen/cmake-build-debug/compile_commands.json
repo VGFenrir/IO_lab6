@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/kajet/Documents/inzynieria/lab6/code_gen/. -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\code_gen.dir\\Database.cpp.obj -c C:\\Users\\kajet\\Documents\\inzynieria\\lab6\\code_gen\\Database.cpp",
+  "file": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/Database.cpp",
+  "output": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/cmake-build-debug/CMakeFiles/code_gen.dir/Database.cpp.obj"
+},
+{
+  "directory": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/kajet/Documents/inzynieria/lab6/code_gen/. -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\code_gen.dir\\Controller.cpp.obj -c C:\\Users\\kajet\\Documents\\inzynieria\\lab6\\code_gen\\Controller.cpp",
+  "file": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/Controller.cpp",
+  "output": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/cmake-build-debug/CMakeFiles/code_gen.dir/Controller.cpp.obj"
+},
+{
+  "directory": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/kajet/Documents/inzynieria/lab6/code_gen/. -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\code_gen.dir\\Login.cpp.obj -c C:\\Users\\kajet\\Documents\\inzynieria\\lab6\\code_gen\\Login.cpp",
+  "file": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/Login.cpp",
+  "output": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/cmake-build-debug/CMakeFiles/code_gen.dir/Login.cpp.obj"
+},
+{
+  "directory": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/kajet/Documents/inzynieria/lab6/code_gen/. -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\code_gen.dir\\Register.cpp.obj -c C:\\Users\\kajet\\Documents\\inzynieria\\lab6\\code_gen\\Register.cpp",
+  "file": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/Register.cpp",
+  "output": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/cmake-build-debug/CMakeFiles/code_gen.dir/Register.cpp.obj"
+},
+{
+  "directory": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/kajet/Documents/inzynieria/lab6/code_gen/. -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\code_gen.dir\\User.cpp.obj -c C:\\Users\\kajet\\Documents\\inzynieria\\lab6\\code_gen\\User.cpp",
+  "file": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/User.cpp",
+  "output": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/cmake-build-debug/CMakeFiles/code_gen.dir/User.cpp.obj"
+},
+{
+  "directory": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/kajet/Documents/inzynieria/lab6/code_gen/. -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\code_gen.dir\\main.cpp.obj -c C:\\Users\\kajet\\Documents\\inzynieria\\lab6\\code_gen\\main.cpp",
+  "file": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/main.cpp",
+  "output": "C:/Users/kajet/Documents/inzynieria/lab6/code_gen/cmake-build-debug/CMakeFiles/code_gen.dir/main.cpp.obj"
+}
+]
